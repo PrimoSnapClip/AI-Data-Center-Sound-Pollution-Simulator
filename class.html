@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sounds of Different AI Data Centers</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: #ffffff;
+      color: #000000;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 24px;
+    }
+
+    h1 {
+      font-size: clamp(2.2rem, 5vw, 3.8rem);
+      font-weight: 800;
+      text-align: center;
+      line-height: 1.15;
+      margin-bottom: 48px;
+      letter-spacing: -0.02em;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 36px;
+      width: 100%;
+      max-width: 1120px;
+    }
+
+    .card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .image-wrapper {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+      background-color: #e5e7eb;
+    }
+
+    .image-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .label {
+      margin-top: 10px;
+      margin-bottom: 14px;
+      font-size: 1.25rem;
+      font-weight: 400;
+      text-align: center;
+    }
+
+    audio {
+      width: 100%;
+    }
+
+    @media (max-width: 860px) {
+      .grid {
+        grid-template-columns: 1fr;
+        max-width: 420px;
+        gap: 48px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Sound Pollution in Different AI<br />Data Centers</h1>
+
+  <main class="grid">
+    <!-- Card 1: Meta Hyperion -->
+    <section class="card">
+        <div class="image-wrapper">
+            <img src="Meta Hyperion.png" alt="Meta Hyperion" />
+        </div>
+        <div class="label">Meta Hyperion</div>
+        <audio controls>
+            <source src="Meta Hyperion.mp3" type="audio/mp3">
+        </audio>
+        <h3>Projected to be the largest data center in Louisiana</h3>
+    </section>
+
+    <!-- Card 2: Fairwater Sites -->
+    <section class="card">
+        <div class="image-wrapper">
+            <img src="Fairwater Sites.png" alt="Fairwater Sites" />
+        </div>
+        <div class="label">Fairwater Sites</div>
+        <audio controls>
+            <source src="Fairwater Sites.mp3" type="audio/mp3">
+        </audio>
+        <h3>The largest operating data center in both Wisconsin and Georgia.</h3>
+    </section>
+
+    <!-- Card 3: Colossus 2 -->
+    <section class="card">
+        <div class="image-wrapper">
+            <img src="Colossus 2 .png" alt="Colossus 2" />
+        </div>
+        <div class="label">Colossus 2</div>
+        <audio controls>
+            <source src="Colossus 2 .mp3" type="audio/mp3">
+        </audio>
+        <h3>The world's largest AI data center</h3>
+    </section>
+  </main>
+
+  <!-- <script>
+    const allAudio = document.querySelectorAll("audio");
+
+    allAudio.forEach((audio) => {
+      audio.addEventListener("play", () => {
+        allAudio.forEach((otherAudio) => {
+          if (otherAudio !== audio) {
+            otherAudio.pause();
+          }
+        });
+      });
+    });
+  </script> -->
+</body>
+</html>
